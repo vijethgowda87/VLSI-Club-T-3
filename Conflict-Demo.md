@@ -2,5 +2,5 @@
 
 
 
-This repository is for VLSI learning.
+This repository focuses on Digital VLSI Design.
 
