@@ -1,6 +1,4 @@
-\# VLSI Learning
+\# VLSI Learning!!
 
-
-
-This repository is for VLSI learning.
+This repository focuses on Analog VLSI Design.
 
